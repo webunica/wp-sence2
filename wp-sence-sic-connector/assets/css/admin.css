@@ -1,0 +1,291 @@
+/**
+ * WP SENCE SIC Connector - Admin Styles
+ */
+
+/* Dashboard Layout */
+.sence-dashboard {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px;
+    margin-top: 20px;
+}
+
+/* Cards */
+.sence-card {
+    background: #fff;
+    border: 1px solid #c3c4c7;
+    border-radius: 4px;
+    padding: 20px;
+    box-shadow: 0 1px 1px rgba(0, 0, 0, 0.04);
+}
+
+.sence-card h2 {
+    margin-top: 0;
+    margin-bottom: 15px;
+    font-size: 18px;
+    border-bottom: 1px solid #dcdcde;
+    padding-bottom: 10px;
+}
+
+/* Status Indicators */
+.sence-status {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 10px 15px;
+    border-radius: 4px;
+    font-weight: 500;
+}
+
+.sence-status .dashicons {
+    font-size: 20px;
+    width: 20px;
+    height: 20px;
+}
+
+.sence-status-success {
+    background-color: #d4edda;
+    color: #155724;
+    border: 1px solid #c3e6cb;
+}
+
+.sence-status-error {
+    background-color: #f8d7da;
+    color: #721c24;
+    border: 1px solid #f5c6cb;
+}
+
+.sence-status-warning {
+    background-color: #fff3cd;
+    color: #856404;
+    border: 1px solid #ffeaa7;
+}
+
+/* Statistics */
+.sence-stats {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+    margin-top: 15px;
+}
+
+.sence-stat {
+    text-align: center;
+    padding: 15px;
+    background: #f6f7f7;
+    border-radius: 4px;
+}
+
+.sence-stat-value {
+    font-size: 32px;
+    font-weight: 700;
+    color: #1d2327;
+    line-height: 1.2;
+}
+
+.sence-stat-value.sence-stat-success {
+    color: #00a32a;
+}
+
+.sence-stat-value.sence-stat-error {
+    color: #d63638;
+}
+
+.sence-stat-label {
+    font-size: 13px;
+    color: #646970;
+    margin-top: 5px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+/* Badges */
+.sence-badge {
+    display: inline-block;
+    padding: 4px 10px;
+    font-size: 12px;
+    font-weight: 600;
+    border-radius: 3px;
+    text-transform: uppercase;
+    letter-spacing: 0.3px;
+}
+
+.sence-badge-pending {
+    background-color: #f0f0f1;
+    color: #646970;
+}
+
+.sence-badge-sent {
+    background-color: #d4edda;
+    color: #155724;
+}
+
+.sence-badge-failed {
+    background-color: #f8d7da;
+    color: #721c24;
+}
+
+.sence-badge-info {
+    background-color: #d1ecf1;
+    color: #0c5460;
+}
+
+.sence-badge-warning {
+    background-color: #fff3cd;
+    color: #856404;
+}
+
+.sence-badge-error {
+    background-color: #f8d7da;
+    color: #721c24;
+}
+
+.sence-badge-debug {
+    background-color: #e7e8ea;
+    color: #50575e;
+}
+
+/* Filters */
+.sence-filters {
+    margin: 20px 0;
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+
+/* Error Details in Queue */
+.sence-error-detail {
+    background-color: #fff3cd;
+    padding: 8px 12px !important;
+}
+
+/* Tables */
+.wp-list-table.sence-table th {
+    font-weight: 600;
+}
+
+.wp-list-table.sence-table td {
+    vertical-align: middle;
+}
+
+/* Logs Context Accordion */
+details summary {
+    cursor: pointer;
+    user-select: none;
+    color: #2271b1;
+}
+
+details summary:hover {
+    color: #135e96;
+}
+
+details[open] summary {
+    margin-bottom: 8px;
+}
+
+/* Responsive */
+@media screen and (max-width: 782px) {
+    .sence-dashboard {
+        grid-template-columns: 1fr;
+    }
+
+    .sence-stats {
+        grid-template-columns: 1fr;
+    }
+
+    .sence-filters {
+        flex-direction: column;
+    }
+
+    .sence-filters .button {
+        width: 100%;
+    }
+}
+
+/* Loading State */
+.sence-loading {
+    display: inline-block;
+    width: 16px;
+    height: 16px;
+    border: 2px solid #f3f3f3;
+    border-top: 2px solid #2271b1;
+    border-radius: 50%;
+    animation: sence-spin 1s linear infinite;
+    vertical-align: middle;
+    margin-left: 8px;
+}
+
+@keyframes sence-spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+/* Notice Styling */
+.notice.sence-notice {
+    border-left-width: 4px;
+    padding: 12px;
+}
+
+/* Settings Page Specific */
+.form-table th {
+    width: 200px;
+}
+
+/* Utility Classes */
+.sence-mt-10 {
+    margin-top: 10px;
+}
+
+.sence-mt-20 {
+    margin-top: 20px;
+}
+
+.sence-mb-10 {
+    margin-bottom: 10px;
+}
+
+.sence-mb-20 {
+    margin-bottom: 20px;
+}
+
+.sence-text-center {
+    text-align: center;
+}
+
+.sence-text-muted {
+    color: #646970;
+    font-size: 13px;
+}
+
+/* Action Buttons in Cards */
+.sence-card .button {
+    margin-top: 10px;
+}
+
+.sence-card .button + .button {
+    margin-left: 8px;
+}
+
+/* Code Display */
+.sence-code {
+    background: #f6f7f7;
+    padding: 2px 6px;
+    border-radius: 3px;
+    font-family: Consolas, Monaco, monospace;
+    font-size: 13px;
+}
+
+/* Empty State */
+.sence-empty-state {
+    text-align: center;
+    padding: 40px 20px;
+    color: #646970;
+}
+
+.sence-empty-state .dashicons {
+    font-size: 48px;
+    width: 48px;
+    height: 48px;
+    color: #c3c4c7;
+    margin-bottom: 16px;
+}
